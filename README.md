@@ -25,7 +25,7 @@ physics library, with Java bindings via [rapier-ffi](https://github.com/aecsocke
 **This project requires Java 19, and the `--enable-preview` `--enable-native-access=ALL-UNNAMED`
 flags!** 
 
-## Features
+## Features!
 
 - [x] Rigid body physics and collision detection
 - [x] Integration with the world, so terrain and entities are automatically included as collision
